@@ -1,0 +1,10 @@
+Sales Analysis Report
+==============================
+Total Orders: 240
+Total Revenue Bdt: 1333400
+Total Items Sold: 734
+Average Order Value Bdt: 5555.83
+Best Product: Formal Blazer
+Best Category: Blazer
+Best City: Chattogram
+Best Month: October 2026

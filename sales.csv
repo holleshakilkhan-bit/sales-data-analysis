@@ -1,0 +1,241 @@
+date,product,category,quantity,price,city
+2026-07-01,Formal Blazer,Blazer,3,3450,Rajshahi
+2026-07-01,Formal Blazer,Blazer,5,3450,Dhaka
+2026-07-01,Polo T-Shirt,T-Shirt,3,850,Chattogram
+2026-07-02,Cotton Shirt,Shirt,1,1250,Dhaka
+2026-07-04,Formal Blazer,Blazer,4,3450,Chattogram
+2026-07-05,Premium Panjabi,Panjabi,3,1850,Dhaka
+2026-07-07,Cotton Kurti,Kurti,5,1350,Rajshahi
+2026-07-07,Cotton Shirt,Shirt,4,1250,Dhaka
+2026-07-07,Premium Panjabi,Panjabi,2,1850,Chattogram
+2026-07-07,Slim Fit Jeans,Pant,3,1650,Chattogram
+2026-07-08,Polo T-Shirt,T-Shirt,2,850,Khulna
+2026-07-09,Premium Panjabi,Panjabi,1,1850,Dhaka
+2026-07-10,Casual Hoodie,Hoodie,5,1450,Rajshahi
+2026-07-10,Cotton Shirt,Shirt,5,1250,Chattogram
+2026-07-11,Slim Fit Jeans,Pant,4,1650,Rajshahi
+2026-07-13,Premium Panjabi,Panjabi,1,1850,Dhaka
+2026-07-14,Cotton Shirt,Shirt,1,1250,Chattogram
+2026-07-16,Casual Hoodie,Hoodie,1,1450,Jessore
+2026-07-16,Cotton Shirt,Shirt,2,1250,Dhaka
+2026-07-17,Cotton Kurti,Kurti,4,1350,Rajshahi
+2026-07-18,Casual Hoodie,Hoodie,5,1450,Khulna
+2026-07-18,Polo T-Shirt,T-Shirt,3,850,Khulna
+2026-07-18,Premium Panjabi,Panjabi,3,1850,Jessore
+2026-07-18,Slim Fit Jeans,Pant,2,1650,Chattogram
+2026-07-19,Premium Panjabi,Panjabi,4,1850,Rajshahi
+2026-07-20,Denim Jacket,Jacket,5,2250,Jessore
+2026-07-20,Formal Blazer,Blazer,2,3450,Khulna
+2026-07-24,Formal Blazer,Blazer,2,3450,Chattogram
+2026-07-24,Polo T-Shirt,T-Shirt,1,850,Chattogram
+2026-07-26,Cotton Kurti,Kurti,3,1350,Chattogram
+2026-07-27,Slim Fit Jeans,Pant,3,1650,Jessore
+2026-07-28,Cotton Kurti,Kurti,2,1350,Dhaka
+2026-07-28,Slim Fit Jeans,Pant,3,1650,Khulna
+2026-07-29,Cotton Shirt,Shirt,2,1250,Rajshahi
+2026-07-30,Formal Blazer,Blazer,3,3450,Jessore
+2026-07-30,Polo T-Shirt,T-Shirt,4,850,Khulna
+2026-07-30,Slim Fit Jeans,Pant,3,1650,Jessore
+2026-07-31,Cotton Kurti,Kurti,5,1350,Rajshahi
+2026-07-31,Slim Fit Jeans,Pant,4,1650,Khulna
+2026-08-01,Formal Blazer,Blazer,5,3450,Khulna
+2026-08-03,Formal Blazer,Blazer,2,3450,Chattogram
+2026-08-03,Formal Blazer,Blazer,4,3450,Khulna
+2026-08-05,Polo T-Shirt,T-Shirt,5,850,Rajshahi
+2026-08-05,Slim Fit Jeans,Pant,2,1650,Chattogram
+2026-08-06,Cotton Shirt,Shirt,1,1250,Dhaka
+2026-08-07,Cotton Kurti,Kurti,2,1350,Jessore
+2026-08-07,Cotton Kurti,Kurti,2,1350,Rajshahi
+2026-08-09,Polo T-Shirt,T-Shirt,1,850,Chattogram
+2026-08-09,Polo T-Shirt,T-Shirt,2,850,Chattogram
+2026-08-09,Slim Fit Jeans,Pant,4,1650,Rajshahi
+2026-08-10,Denim Jacket,Jacket,4,2250,Khulna
+2026-08-10,Denim Jacket,Jacket,5,2250,Khulna
+2026-08-10,Premium Panjabi,Panjabi,5,1850,Jessore
+2026-08-11,Denim Jacket,Jacket,4,2250,Khulna
+2026-08-11,Premium Panjabi,Panjabi,5,1850,Khulna
+2026-08-12,Cotton Kurti,Kurti,4,1350,Chattogram
+2026-08-13,Cotton Shirt,Shirt,3,1250,Rajshahi
+2026-08-14,Cotton Shirt,Shirt,2,1250,Jessore
+2026-08-15,Formal Blazer,Blazer,5,3450,Rajshahi
+2026-08-16,Formal Blazer,Blazer,4,3450,Dhaka
+2026-08-17,Cotton Shirt,Shirt,5,1250,Jessore
+2026-08-17,Polo T-Shirt,T-Shirt,2,850,Chattogram
+2026-08-18,Cotton Shirt,Shirt,1,1250,Chattogram
+2026-08-18,Denim Jacket,Jacket,2,2250,Chattogram
+2026-08-18,Formal Blazer,Blazer,1,3450,Chattogram
+2026-08-19,Casual Hoodie,Hoodie,1,1450,Rajshahi
+2026-08-21,Denim Jacket,Jacket,3,2250,Khulna
+2026-08-21,Formal Blazer,Blazer,4,3450,Khulna
+2026-08-22,Formal Blazer,Blazer,5,3450,Dhaka
+2026-08-23,Polo T-Shirt,T-Shirt,1,850,Khulna
+2026-08-24,Casual Hoodie,Hoodie,3,1450,Khulna
+2026-08-24,Cotton Kurti,Kurti,1,1350,Dhaka
+2026-08-24,Formal Blazer,Blazer,2,3450,Khulna
+2026-08-24,Slim Fit Jeans,Pant,5,1650,Rajshahi
+2026-08-25,Casual Hoodie,Hoodie,1,1450,Jessore
+2026-08-25,Premium Panjabi,Panjabi,5,1850,Rajshahi
+2026-08-27,Cotton Shirt,Shirt,3,1250,Jessore
+2026-08-28,Formal Blazer,Blazer,1,3450,Dhaka
+2026-08-28,Polo T-Shirt,T-Shirt,1,850,Dhaka
+2026-08-28,Premium Panjabi,Panjabi,3,1850,Chattogram
+2026-08-28,Premium Panjabi,Panjabi,3,1850,Rajshahi
+2026-08-29,Premium Panjabi,Panjabi,5,1850,Dhaka
+2026-08-30,Cotton Kurti,Kurti,1,1350,Rajshahi
+2026-08-30,Slim Fit Jeans,Pant,2,1650,Chattogram
+2026-09-01,Formal Blazer,Blazer,5,3450,Khulna
+2026-09-01,Polo T-Shirt,T-Shirt,2,850,Jessore
+2026-09-02,Cotton Shirt,Shirt,4,1250,Dhaka
+2026-09-02,Formal Blazer,Blazer,2,3450,Jessore
+2026-09-02,Formal Blazer,Blazer,5,3450,Chattogram
+2026-09-02,Polo T-Shirt,T-Shirt,1,850,Rajshahi
+2026-09-02,Premium Panjabi,Panjabi,5,1850,Jessore
+2026-09-03,Denim Jacket,Jacket,1,2250,Jessore
+2026-09-03,Premium Panjabi,Panjabi,1,1850,Chattogram
+2026-09-05,Slim Fit Jeans,Pant,5,1650,Khulna
+2026-09-06,Cotton Kurti,Kurti,5,1350,Chattogram
+2026-09-06,Cotton Shirt,Shirt,2,1250,Dhaka
+2026-09-06,Polo T-Shirt,T-Shirt,4,850,Jessore
+2026-09-07,Casual Hoodie,Hoodie,2,1450,Jessore
+2026-09-07,Cotton Shirt,Shirt,2,1250,Rajshahi
+2026-09-08,Cotton Kurti,Kurti,4,1350,Jessore
+2026-09-09,Formal Blazer,Blazer,1,3450,Dhaka
+2026-09-09,Premium Panjabi,Panjabi,1,1850,Khulna
+2026-09-09,Premium Panjabi,Panjabi,1,1850,Rajshahi
+2026-09-10,Casual Hoodie,Hoodie,5,1450,Chattogram
+2026-09-10,Denim Jacket,Jacket,2,2250,Chattogram
+2026-09-10,Formal Blazer,Blazer,5,3450,Jessore
+2026-09-11,Denim Jacket,Jacket,1,2250,Dhaka
+2026-09-12,Denim Jacket,Jacket,4,2250,Jessore
+2026-09-13,Premium Panjabi,Panjabi,2,1850,Khulna
+2026-09-13,Slim Fit Jeans,Pant,4,1650,Jessore
+2026-09-14,Cotton Kurti,Kurti,2,1350,Chattogram
+2026-09-14,Polo T-Shirt,T-Shirt,3,850,Dhaka
+2026-09-16,Cotton Kurti,Kurti,5,1350,Jessore
+2026-09-16,Formal Blazer,Blazer,2,3450,Chattogram
+2026-09-16,Premium Panjabi,Panjabi,5,1850,Dhaka
+2026-09-17,Casual Hoodie,Hoodie,1,1450,Khulna
+2026-09-17,Formal Blazer,Blazer,2,3450,Jessore
+2026-09-17,Formal Blazer,Blazer,4,3450,Jessore
+2026-09-17,Polo T-Shirt,T-Shirt,1,850,Dhaka
+2026-09-18,Polo T-Shirt,T-Shirt,2,850,Dhaka
+2026-09-19,Formal Blazer,Blazer,3,3450,Jessore
+2026-09-19,Polo T-Shirt,T-Shirt,3,850,Chattogram
+2026-09-19,Polo T-Shirt,T-Shirt,4,850,Chattogram
+2026-09-21,Cotton Shirt,Shirt,2,1250,Khulna
+2026-09-22,Casual Hoodie,Hoodie,4,1450,Khulna
+2026-09-23,Casual Hoodie,Hoodie,4,1450,Khulna
+2026-09-24,Casual Hoodie,Hoodie,5,1450,Jessore
+2026-09-25,Cotton Shirt,Shirt,2,1250,Dhaka
+2026-09-27,Casual Hoodie,Hoodie,4,1450,Rajshahi
+2026-09-27,Cotton Kurti,Kurti,3,1350,Jessore
+2026-09-29,Cotton Kurti,Kurti,4,1350,Chattogram
+2026-09-29,Polo T-Shirt,T-Shirt,3,850,Jessore
+2026-10-01,Denim Jacket,Jacket,4,2250,Jessore
+2026-10-01,Polo T-Shirt,T-Shirt,2,850,Rajshahi
+2026-10-03,Slim Fit Jeans,Pant,5,1650,Rajshahi
+2026-10-05,Cotton Kurti,Kurti,2,1350,Jessore
+2026-10-06,Casual Hoodie,Hoodie,2,1450,Chattogram
+2026-10-06,Cotton Shirt,Shirt,3,1250,Khulna
+2026-10-06,Premium Panjabi,Panjabi,4,1850,Dhaka
+2026-10-06,Premium Panjabi,Panjabi,4,1850,Khulna
+2026-10-06,Slim Fit Jeans,Pant,5,1650,Rajshahi
+2026-10-08,Casual Hoodie,Hoodie,4,1450,Dhaka
+2026-10-08,Cotton Kurti,Kurti,5,1350,Rajshahi
+2026-10-08,Premium Panjabi,Panjabi,5,1850,Chattogram
+2026-10-11,Casual Hoodie,Hoodie,3,1450,Jessore
+2026-10-11,Denim Jacket,Jacket,1,2250,Rajshahi
+2026-10-11,Polo T-Shirt,T-Shirt,2,850,Jessore
+2026-10-12,Premium Panjabi,Panjabi,5,1850,Chattogram
+2026-10-13,Casual Hoodie,Hoodie,4,1450,Khulna
+2026-10-13,Casual Hoodie,Hoodie,5,1450,Chattogram
+2026-10-13,Denim Jacket,Jacket,5,2250,Chattogram
+2026-10-13,Denim Jacket,Jacket,5,2250,Dhaka
+2026-10-14,Denim Jacket,Jacket,3,2250,Chattogram
+2026-10-14,Premium Panjabi,Panjabi,2,1850,Rajshahi
+2026-10-15,Casual Hoodie,Hoodie,5,1450,Khulna
+2026-10-15,Premium Panjabi,Panjabi,2,1850,Chattogram
+2026-10-16,Casual Hoodie,Hoodie,3,1450,Dhaka
+2026-10-16,Formal Blazer,Blazer,1,3450,Chattogram
+2026-10-17,Casual Hoodie,Hoodie,3,1450,Dhaka
+2026-10-18,Formal Blazer,Blazer,5,3450,Rajshahi
+2026-10-21,Casual Hoodie,Hoodie,2,1450,Jessore
+2026-10-21,Denim Jacket,Jacket,1,2250,Dhaka
+2026-10-22,Polo T-Shirt,T-Shirt,5,850,Chattogram
+2026-10-24,Denim Jacket,Jacket,3,2250,Rajshahi
+2026-10-25,Formal Blazer,Blazer,4,3450,Rajshahi
+2026-10-27,Casual Hoodie,Hoodie,4,1450,Rajshahi
+2026-10-27,Slim Fit Jeans,Pant,1,1650,Khulna
+2026-10-28,Formal Blazer,Blazer,4,3450,Khulna
+2026-10-28,Formal Blazer,Blazer,5,3450,Jessore
+2026-10-28,Slim Fit Jeans,Pant,5,1650,Rajshahi
+2026-10-29,Casual Hoodie,Hoodie,4,1450,Khulna
+2026-10-29,Polo T-Shirt,T-Shirt,4,850,Rajshahi
+2026-10-30,Casual Hoodie,Hoodie,4,1450,Rajshahi
+2026-10-30,Denim Jacket,Jacket,4,2250,Jessore
+2026-10-30,Polo T-Shirt,T-Shirt,4,850,Chattogram
+2026-10-31,Premium Panjabi,Panjabi,3,1850,Khulna
+2026-11-01,Denim Jacket,Jacket,4,2250,Rajshahi
+2026-11-02,Slim Fit Jeans,Pant,2,1650,Khulna
+2026-11-03,Cotton Shirt,Shirt,4,1250,Khulna
+2026-11-03,Premium Panjabi,Panjabi,1,1850,Khulna
+2026-11-04,Casual Hoodie,Hoodie,2,1450,Chattogram
+2026-11-04,Cotton Shirt,Shirt,1,1250,Jessore
+2026-11-06,Denim Jacket,Jacket,4,2250,Jessore
+2026-11-07,Casual Hoodie,Hoodie,1,1450,Chattogram
+2026-11-07,Cotton Kurti,Kurti,5,1350,Chattogram
+2026-11-07,Cotton Shirt,Shirt,3,1250,Rajshahi
+2026-11-08,Cotton Shirt,Shirt,4,1250,Rajshahi
+2026-11-08,Formal Blazer,Blazer,4,3450,Chattogram
+2026-11-08,Slim Fit Jeans,Pant,1,1650,Khulna
+2026-11-09,Polo T-Shirt,T-Shirt,3,850,Chattogram
+2026-11-10,Denim Jacket,Jacket,1,2250,Rajshahi
+2026-11-10,Polo T-Shirt,T-Shirt,1,850,Dhaka
+2026-11-15,Casual Hoodie,Hoodie,1,1450,Jessore
+2026-11-15,Cotton Shirt,Shirt,4,1250,Jessore
+2026-11-17,Cotton Shirt,Shirt,5,1250,Chattogram
+2026-11-17,Polo T-Shirt,T-Shirt,2,850,Khulna
+2026-11-18,Premium Panjabi,Panjabi,4,1850,Jessore
+2026-11-18,Slim Fit Jeans,Pant,3,1650,Rajshahi
+2026-11-19,Cotton Kurti,Kurti,5,1350,Jessore
+2026-11-19,Formal Blazer,Blazer,5,3450,Khulna
+2026-11-19,Premium Panjabi,Panjabi,5,1850,Chattogram
+2026-11-19,Slim Fit Jeans,Pant,2,1650,Chattogram
+2026-11-21,Cotton Kurti,Kurti,5,1350,Dhaka
+2026-11-22,Cotton Shirt,Shirt,1,1250,Rajshahi
+2026-11-22,Formal Blazer,Blazer,1,3450,Dhaka
+2026-11-23,Cotton Kurti,Kurti,3,1350,Jessore
+2026-11-23,Cotton Shirt,Shirt,1,1250,Chattogram
+2026-11-25,Polo T-Shirt,T-Shirt,1,850,Jessore
+2026-11-26,Casual Hoodie,Hoodie,4,1450,Chattogram
+2026-11-26,Premium Panjabi,Panjabi,3,1850,Rajshahi
+2026-11-27,Cotton Kurti,Kurti,4,1350,Jessore
+2026-11-27,Denim Jacket,Jacket,5,2250,Rajshahi
+2026-11-28,Formal Blazer,Blazer,1,3450,Dhaka
+2026-11-28,Polo T-Shirt,T-Shirt,5,850,Dhaka
+2026-11-29,Polo T-Shirt,T-Shirt,1,850,Khulna
+2026-12-01,Cotton Shirt,Shirt,5,1250,Jessore
+2026-12-01,Premium Panjabi,Panjabi,4,1850,Khulna
+2026-12-02,Formal Blazer,Blazer,1,3450,Chattogram
+2026-12-02,Formal Blazer,Blazer,1,3450,Jessore
+2026-12-02,Polo T-Shirt,T-Shirt,3,850,Dhaka
+2026-12-02,Polo T-Shirt,T-Shirt,4,850,Dhaka
+2026-12-03,Cotton Kurti,Kurti,2,1350,Rajshahi
+2026-12-03,Polo T-Shirt,T-Shirt,2,850,Khulna
+2026-12-03,Slim Fit Jeans,Pant,5,1650,Dhaka
+2026-12-04,Cotton Shirt,Shirt,4,1250,Chattogram
+2026-12-04,Premium Panjabi,Panjabi,5,1850,Khulna
+2026-12-06,Polo T-Shirt,T-Shirt,5,850,Chattogram
+2026-12-08,Polo T-Shirt,T-Shirt,3,850,Chattogram
+2026-12-09,Polo T-Shirt,T-Shirt,4,850,Chattogram
+2026-12-09,Premium Panjabi,Panjabi,2,1850,Dhaka
+2026-12-10,Casual Hoodie,Hoodie,1,1450,Dhaka
+2026-12-10,Casual Hoodie,Hoodie,2,1450,Khulna
+2026-12-10,Denim Jacket,Jacket,2,2250,Chattogram
+2026-12-10,Formal Blazer,Blazer,5,3450,Chattogram
+2026-12-11,Cotton Shirt,Shirt,1,1250,Khulna
+2026-12-11,Polo T-Shirt,T-Shirt,3,850,Jessore
+2026-12-12,Denim Jacket,Jacket,2,2250,Khulna
+2026-12-14,Cotton Kurti,Kurti,2,1350,Chattogram
+2026-12-14,Cotton Shirt,Shirt,1,1250,Jessore
+2026-12-14,Denim Jacket,Jacket,3,2250,Dhaka
